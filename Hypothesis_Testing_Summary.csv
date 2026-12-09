@@ -1,0 +1,12 @@
+Metric,Value
+City 1,Patna
+City 2,Kolkata
+City 1 Average Order Value,140720.16506756758
+City 2 Average Order Value,143063.25431818183
+Mean Difference,-2343.0892506142554
+T-statistic,-0.17012600837614597
+P-value,0.8650370156910607
+Confidence Interval Lower,-29457.19903416361
+Confidence Interval Upper,24771.020532935097
+Significance Level,0.05
+Result,Not Significant
